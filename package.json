@@ -1,0 +1,26 @@
+{
+  "name": "gen-ai",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "gen-ai",
+    "gemini",
+    "langchain",
+    "javascript"
+  ],
+  "author": "rohit Singh (singh.rohit33178@gmail.com)",
+  "license": "ISC",
+  "description": "this prject is related to implement openai, langchain",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^17.2.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
