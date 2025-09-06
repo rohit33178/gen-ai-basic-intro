@@ -1,14 +1,14 @@
 # gen-ai
 
 > Version: 1.0.0
-> Description: this prject is related to implement openai, langchain
+> Description: this prject is related to implement gemini, langchain
 > Author: rohit Singh (singh.rohit33178@gmail.com)
 > License: ISC
-> keyword: ["gen-ai", "openai", "langchain", "javascript"]
+> Keywords: gen-ai, gemini, langchain, javascript
 
 ## Overview
 
-This is a Node.js project using OpenAI and dotenv libraries.
+This is a Node.js project using OpenAI, Gemini, LangChain, and dotenv libraries.
 
 ## Project Structure
 
@@ -27,17 +27,24 @@ Basic/
    ```
 2. **Run the project:**
    ```bash
-   node src/index.js
+   npm start
+   ```
+3. **Development mode:**
+   ```bash
+   npm run dev
    ```
 
 ## Scripts
 
+- `npm start` — Run the application
+- `npm run dev` — Start in development mode with nodemon
 - `npm test` — Echoes an error (no test specified)
 
 ## Dependencies
 
+- [@google/genai](https://www.npmjs.com/package/@google/genai) ^1.0.0
 - [dotenv](https://www.npmjs.com/package/dotenv) ^17.2.2
-- [openai](https://www.npmjs.com/package/openai) ^5.19.1
+- [nodemon](https://www.npmjs.com/package/nodemon) ^3.1.10 (dev)
 
 ## License
 
